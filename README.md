@@ -22,6 +22,8 @@ Cat_Dog_Classfification_ML_Model/
 
 ## 📓 Notebooks
 
+[Animal Image Classification with MobileNetV2 on Kaggle](https://www.kaggle.com/code/murtazakhanpro/animal-image-classification-with-mobilenetv2) tracks the latest version. The badges below link to specific notebook versions.
+
 | Notebook | Model / Framework | Task | Open in Kaggle |
 | :--- | :--- | :--- | :--- |
 | [`multiclassificaiton-animals.ipynb`](./multiclassificaiton-animals.ipynb) | `MobileNetV2` (TensorFlow / Keras) | 5-species animal image classification using transfer learning | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/murtazakhanpro/multiclassificaiton-animals?scriptVersionId=386193561) |
