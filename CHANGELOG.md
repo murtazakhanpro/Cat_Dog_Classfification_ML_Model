@@ -8,3 +8,4 @@
 - Automated update #493
 - Automated update #494
 - Automated update #495
+- Automated update #496
