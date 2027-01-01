@@ -100,3 +100,4 @@
 - Automated update #585
 - Automated update #586
 - Automated update #587
+- Automated update #588
