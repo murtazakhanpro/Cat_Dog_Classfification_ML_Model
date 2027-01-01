@@ -19,3 +19,4 @@
 - Automated update #504
 - Automated update #505
 - Automated update #506
+- Automated update #507
